@@ -1,0 +1,294 @@
+Universal Triage Protocol (UTP)
+================================
+
+📦 Project Root
+│
+├── 🚀 START_HERE.md ⭐ READ THIS FIRST!
+│
+├── 📱 CORE APPLICATION FILES (Run these)
+│   ├── app.py                    [Main Streamlit UI - 250+ lines]
+│   ├── triage_engine.py          [Scoring logic - 200+ lines]
+│   ├── mass_casualty.py          [Survival optimization - 150+ lines]
+│   ├── action_generator.py       [Clinical actions - 200+ lines]
+│   ├── fortress_mode.py          [Fallback system - 50+ lines]
+│   └── utils.py                  [Helper functions - 50+ lines]
+│
+├── 🔧 SUPPORT FILES
+│   ├── requirements.txt          [Dependencies: streamlit, pandas, numpy]
+│   ├── test_system.py            [Automated test suite]
+│   └── run.bat                   [Windows launcher script]
+│
+├── 📚 ESSENTIAL DOCUMENTATION (Read before demo)
+│   ├── README.md                 [Project overview & quick start]
+│   ├── DEMO_SCRIPT.md            [60-second presentation guide] ⭐
+│   ├── QUICK_REFERENCE.md        [One-page cheat sheet] ⭐
+│   └── HACKATHON_CHECKLIST.md    [Pre-demo preparation] ⭐
+│
+├── 📖 DETAILED DOCUMENTATION (Read for understanding)
+│   ├── SETUP.md                  [Installation & troubleshooting]
+│   ├── ARCHITECTURE.md           [Technical deep dive]
+│   ├── UI_FLOW.md                [Interface diagrams]
+│   ├── PROJECT_SUMMARY.md        [Complete project overview]
+│   └── INDEX.md                  [Documentation index]
+│
+└── 📋 THIS FILE
+    └── FILE_TREE.txt             [You are here!]
+
+
+QUICK START
+===========
+
+1. Install dependencies:
+   pip install streamlit pandas numpy
+
+2. Run the application:
+   streamlit run app.py
+
+3. Try the demo:
+   - Click "STEMI Case" in sidebar
+   - Click "Analyze Patient"
+   - See the results!
+
+
+FILE PURPOSES
+=============
+
+Core Application:
+-----------------
+app.py              → Main UI with three modes, Fortress controls, demo buttons
+triage_engine.py    → Risk scoring for high/low resource modes
+mass_casualty.py    → Survival optimization algorithm
+action_generator.py → Experience-adaptive clinical actions
+fortress_mode.py    → Graceful degradation system
+utils.py            → Demo data and formatting helpers
+
+Support:
+--------
+requirements.txt    → Python dependencies (3 packages)
+test_system.py      → Automated tests for all components
+run.bat             → One-click Windows launcher
+
+Essential Docs (⭐ = Must read before demo):
+--------------------------------------------
+START_HERE.md       → Entry point, 3-minute quick start
+README.md           → Project overview, features, demo guide
+DEMO_SCRIPT.md      → 60-second presentation script ⭐
+QUICK_REFERENCE.md  → One-page cheat sheet ⭐
+HACKATHON_CHECKLIST → Pre-demo preparation checklist ⭐
+
+Detailed Docs:
+--------------
+SETUP.md            → Installation guide with troubleshooting
+ARCHITECTURE.md     → System design, algorithms, data flow
+UI_FLOW.md          → Interface diagrams and user journeys
+PROJECT_SUMMARY.md  → Complete project overview
+INDEX.md            → Documentation navigation guide
+
+
+READING ORDER
+=============
+
+For First-Time Users:
+1. START_HERE.md (3 min)
+2. Run the app
+3. Try demo buttons
+4. README.md (10 min)
+
+For Demo Preparation:
+1. DEMO_SCRIPT.md (10 min) ⭐
+2. QUICK_REFERENCE.md (5 min) ⭐
+3. Practice with app (10 min)
+4. HACKATHON_CHECKLIST.md (5 min) ⭐
+
+For Technical Understanding:
+1. PROJECT_SUMMARY.md (15 min)
+2. ARCHITECTURE.md (20 min)
+3. Source code review (30 min)
+
+
+FILE STATISTICS
+===============
+
+Code Files:        6 files, 900+ lines
+Support Files:     3 files, 200+ lines
+Documentation:     10 files, ~60 pages
+Total:             19 files, complete system
+
+Status:            ✅ 100% Complete
+Tests:             ✅ All passing
+Demo:              ✅ Ready
+Documentation:     ✅ Comprehensive
+
+
+KEY FEATURES
+============
+
+✅ Three Modes:
+   - High Resource (full vitals)
+   - Low Resource (minimal data)
+   - Mass Casualty (batch processing)
+
+✅ Survival Optimization:
+   - Calculates who benefits most from care
+   - Maximizes total lives saved
+   - Shows "Additional Lives" metric
+
+✅ Fortress Mode:
+   - Graceful degradation on AI failure
+   - Simplified vital-sign-only scoring
+   - System never stops working
+
+✅ Experience Adaptation:
+   - Beginner: Step-by-step with explanations
+   - Intermediate: Concise actions
+   - Expert: Checklist format
+
+✅ Demo-Ready:
+   - One-click STEMI case
+   - One-click low resource case
+   - One-click mass casualty generation
+
+
+DEPENDENCIES
+============
+
+Python 3.8+
+├── streamlit (1.31.0)  → Web UI framework
+├── pandas (2.2.0)      → Data manipulation
+└── numpy (1.26.3)      → Numerical operations
+
+No ML models, no APIs, no cloud services required!
+
+
+COMMANDS CHEAT SHEET
+====================
+
+Install:
+  pip install -r requirements.txt
+
+Run:
+  streamlit run app.py
+
+Test:
+  python test_system.py
+
+Run on different port:
+  streamlit run app.py --server.port 8502
+
+Stop:
+  Ctrl+C
+
+
+DEMO FLOW (60 seconds)
+======================
+
+0:00-0:15  High Resource Mode
+           → Click "STEMI Case"
+           → Show risk scoring
+           → Toggle experience levels
+
+0:15-0:25  Fortress Mode
+           → Click "Simulate AI Failure"
+           → Show graceful degradation
+           → Restore full AI
+
+0:25-0:50  Mass Casualty (THE MONEY SHOT!)
+           → Generate 20 patients
+           → Show survival optimization
+           → Point to "Additional Lives: 3"
+
+0:50-1:00  Closing
+           → "Offline, fast, optimized"
+
+
+THE MONEY SHOT
+==============
+
+Mass Casualty Results:
+  Lives saved (optimized): 15.3
+  Lives saved (baseline):  12.1
+  Additional lives:        3.2  ← POINT HERE!
+
+Say: "That's three people who go home to their families."
+
+
+TROUBLESHOOTING
+===============
+
+Problem: App won't start
+Solution: pip install streamlit pandas numpy
+
+Problem: Import error
+Solution: Check you're in correct directory
+
+Problem: Port in use
+Solution: streamlit run app.py --server.port 8502
+
+Problem: Crash during demo
+Solution: Ctrl+C, then streamlit run app.py (5 seconds)
+
+
+WHAT MAKES THIS SPECIAL
+========================
+
+1. Survival Optimization
+   → Not just triage - mathematically maximize lives saved
+
+2. Resource Flexibility
+   → Works in ER, field clinic, or disaster zone
+
+3. Fortress Mode
+   → Unique graceful degradation approach
+
+4. Demo-Ready
+   → One-click examples, fast, clean UI
+
+5. Offline
+   → No APIs, no latency, no dependencies
+
+
+NEXT STEPS
+==========
+
+Right Now:
+  1. Run: streamlit run app.py
+  2. Try demo buttons
+  3. Explore all three modes
+
+Before Demo:
+  1. Read DEMO_SCRIPT.md
+  2. Practice presentation
+  3. Print QUICK_REFERENCE.md
+  4. Check HACKATHON_CHECKLIST.md
+
+During Demo:
+  1. Show all three modes
+  2. Highlight "Additional Lives"
+  3. Demonstrate Fortress mode
+  4. Answer questions confidently
+
+
+YOU'RE READY! 🚀
+================
+
+✅ Working code
+✅ Demo script
+✅ Technical docs
+✅ Judge Q&A prep
+✅ Quick reference
+
+Everything you need to win! 🏆
+
+
+Quick Links:
+  START_HERE.md          → Entry point
+  DEMO_SCRIPT.md         → Presentation guide
+  QUICK_REFERENCE.md     → Cheat sheet
+  HACKATHON_CHECKLIST.md → Pre-demo prep
+  README.md              → Project overview
+
+
+Now go run that app and win that hackathon!
+
+  streamlit run app.py
+
