@@ -1,0 +1,127 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║              QUICK GITHUB PUSH GUIDE (3 MINUTES)                    ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+✅ YOUR CODE IS ALREADY COMMITTED LOCALLY!
+   23 files, 4,744 lines ready to push
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                    METHOD 1: MANUAL (RECOMMENDED)                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+STEP 1: Create GitHub Repository (2 minutes)
+────────────────────────────────────────────────────────────────────────
+1. Open browser: https://github.com/new
+2. Repository name: universal-triage-protocol
+3. Description: Emergency medical triage with survival optimization
+4. Make it PUBLIC
+5. DO NOT check "Add README"
+6. Click "Create repository"
+
+STEP 2: Copy Your Repository URL
+────────────────────────────────────────────────────────────────────────
+After creating, GitHub shows:
+https://github.com/YOUR_USERNAME/universal-triage-protocol.git
+
+Copy this URL!
+
+STEP 3: Run These Commands (1 minute)
+────────────────────────────────────────────────────────────────────────
+Open PowerShell in this folder and run:
+
+git remote add origin https://github.com/YOUR_USERNAME/universal-triage-protocol.git
+git branch -M main
+git push -u origin main
+
+Replace YOUR_USERNAME with your actual GitHub username!
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                    METHOD 2: USE THE SCRIPT                          │
+└──────────────────────────────────────────────────────────────────────┘
+
+1. Create the GitHub repository (same as above)
+2. Double-click: push_to_github.bat
+3. Paste your repository URL when asked
+4. Done!
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                    METHOD 3: GITHUB CLI (FASTEST)                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+If you have GitHub CLI installed:
+
+gh repo create universal-triage-protocol --public --source=. --remote=origin --push
+
+That's it! One command!
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                         WHAT GETS PUSHED                             │
+└──────────────────────────────────────────────────────────────────────┘
+
+✅ Core Application (6 files)
+   - app.py (dark medical theme)
+   - triage_engine.py
+   - mass_casualty.py
+   - action_generator.py
+   - fortress_mode.py
+   - utils.py
+
+✅ Documentation (12 files)
+   - README.md
+   - SETUP.md
+   - DEMO_SCRIPT.md
+   - QUICK_REFERENCE.md
+   - HACKATHON_CHECKLIST.md
+   - ARCHITECTURE.md
+   - And 6 more...
+
+✅ Support Files (5 files)
+   - requirements.txt
+   - test_system.py
+   - run.bat
+   - .gitignore
+   - GitHub setup guides
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                         TROUBLESHOOTING                              │
+└──────────────────────────────────────────────────────────────────────┘
+
+ERROR: "remote origin already exists"
+FIX:   git remote remove origin
+       Then try again
+
+ERROR: "failed to push"
+FIX:   git pull origin main --allow-unrelated-histories
+       git push -u origin main
+
+ERROR: "Authentication failed"
+FIX:   Use Personal Access Token instead of password
+       Generate at: https://github.com/settings/tokens
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                         AFTER PUSHING                                │
+└──────────────────────────────────────────────────────────────────────┘
+
+1. Visit: https://github.com/YOUR_USERNAME/universal-triage-protocol
+2. Add topics: medical, triage, healthcare, streamlit, python, hackathon
+3. Share the link with judges!
+
+┌──────────────────────────────────────────────────────────────────────┐
+│                         NEED HELP?                                   │
+└──────────────────────────────────────────────────────────────────────┘
+
+Your code is ready. You just need to:
+1. Create GitHub repo (2 min)
+2. Run 3 commands (1 min)
+
+Total: 3 minutes!
+
+For detailed guide, see: GITHUB_SETUP.md
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║                    YOUR CODE IS READY TO PUSH!                       ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
